@@ -548,6 +548,61 @@
   .yt-short{max-width:360px; margin:28px auto 0; aspect-ratio:9/16; border-radius:14px; overflow:hidden;}
   .yt-short iframe{width:100%; height:100%; border:0; display:block;}
 </style>
+<style id="light-theme">
+  /* ============ LIGHT THEME (matches homepage) ============ */
+  :root{
+    --teal:#0E3B42; --teal-2:#0A4952; --teal-text:#0B7A6E; --ring:#12937E;
+    --mint:#00FFD1; --mint-soft:#E6FBF6;
+    --bg:#FFFFFF; --bg-alt:#F6F8F8; --tint:#EAF4F1; --tint-2:#ECF4F1; --tint-line:#CDE3DD;
+    --ink:#0F1F22; --ink-soft:#56676A; --line:#E3E8E9;
+    --shadow-sm:0 1px 2px rgba(15,31,34,0.06); --shadow-md:0 6px 20px rgba(15,31,34,0.07);
+    --line-light:#E3E8E9;
+  }
+  body{background:var(--bg); color:var(--ink);}
+  h1,h2,h3,h4,.display{font-family:'Inter',sans-serif; letter-spacing:-0.02em; font-weight:700;}
+
+  /* Nav: brand teal so the logo stays identical */
+  .site-nav{background:var(--teal); border-bottom:0;}
+  .nav-tabs{background:transparent; border:0;}
+  .nav-tab{color:rgba(255,255,255,0.75); border-radius:8px;}
+  .nav-tab.active{background:rgba(255,255,255,0.1); color:#fff; box-shadow:inset 0 -2px 0 var(--mint);}
+  .social-btn{border-color:rgba(255,255,255,0.25);}
+  .social-btn:hover{background:transparent; transform:none;}
+  .nav-cta{border-radius:8px;}
+  @media (max-width:720px){
+    .nav-tabs{justify-content:flex-start;}
+    .nav-tab{background:transparent; border:0;}
+    .nav-tab.active{border:0;}
+  }
+
+  /* Footer */
+  .site-footer{background:var(--teal); color:rgba(255,255,255,0.7); border-top:0;}
+  .footer-support-btn{font-family:'Inter',sans-serif; border-radius:8px; font-size:0.74rem;}
+  .footer-support-btn:hover{box-shadow:none; transform:none; background:#4DFFE0;}
+  .nav-cta{color:#fff; border-color:rgba(255,255,255,0.35);}
+  .nav-cta:hover{background:rgba(255,255,255,0.1); color:#fff;}
+  /* ---------- Meet Vince page ---------- */
+  .blog-hero{background:var(--tint-2); color:var(--ink); border-bottom:1px solid var(--tint-line);}
+  .blog-hero h1{color:var(--ink);}
+  .blog-hero p{color:var(--ink-soft);}
+  .blog-meta-row{font-family:'Inter',sans-serif; color:var(--teal-text); font-weight:500; letter-spacing:0.02em; font-size:0.85rem;}
+  .share-btn{border-color:var(--line); border-radius:8px;}
+  .share-btn:hover{border-color:var(--ring); color:var(--ring); background:#fff;}
+  .article-wrap h2{font-weight:700; font-size:1.35rem;}
+  .article-wrap a{color:var(--teal-text); text-decoration-color:var(--tint-line);}
+  .article-wrap ul.bullet-list li::before{background:var(--ring);}
+  .article-divider{background:var(--line);}
+  .shorts-embed .shorts-frame{border-radius:12px; box-shadow:var(--shadow-md); outline:1px solid var(--tint-line);}
+  .shorts-embed figcaption,.article-byline{font-family:'Inter',sans-serif;}
+  .article-byline .avatar{font-family:'Inter',sans-serif; border:2px solid var(--ring);}
+  .yt-short{border-radius:12px; box-shadow:var(--shadow-md);}
+  .related-card{background:var(--tint); border-color:var(--tint-line); border-radius:12px; box-shadow:var(--shadow-sm);}
+  .related-card:hover{transform:none; box-shadow:var(--shadow-md); border-color:#9FD9CC;}
+  .related-card .card-tag{font-family:'Inter',sans-serif; color:var(--teal-text); background:#fff; border:1px solid var(--tint-line); letter-spacing:0.06em;}
+  .related-card h4{font-weight:600;}
+  .related-card .card-read{font-family:'Inter',sans-serif; font-size:0.78rem; color:var(--teal-text);}
+  .site-footer .footer-support-btn{font-family:'Inter',sans-serif; border-radius:8px; box-shadow:none;}
+</style>
 </head>
 <body>
 

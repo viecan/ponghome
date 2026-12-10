@@ -17,7 +17,7 @@
 <meta property="og:title" content="Table Tennis Video Editor | Pong Home">
 <meta property="og:description" content="Turn match videos into coaching clips: slow motion, comments, arrows, music and rallies only. Runs in your browser, nothing is uploaded.">
 <meta property="og:url" content="https://ponghome.com/editor">
-<meta name="theme-color" content="#082C3A">
+<meta name="theme-color" content="#0E3B42">
 <link rel="canonical" href="https://ponghome.com/editor">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3546'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%2300FFE6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -148,6 +148,53 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:auto minmax(0,1fr) 3
 .trn.on{background:var(--cy);border-color:var(--cy)}.trn.on b{color:#06303D}
 .trn.sel{outline:2px solid #fff;outline-offset:2px}
 
+</style>
+<style id="light-theme">
+  /* ============ LIGHT THEME (matches homepage) ============ */
+  .site-nav{background:#0E3B42 !important; border-bottom:0 !important;}
+  .site-nav .nav-tabs{background:transparent; border:0;}
+  .site-nav .nav-tab{color:rgba(255,255,255,0.75); border-radius:8px;}
+  .site-nav .nav-tab.active{background:rgba(255,255,255,0.1); color:#fff; box-shadow:inset 0 -2px 0 #00FFD1;}
+  .site-nav .social-btn{border-color:rgba(255,255,255,0.25);}
+  .site-nav .social-btn:hover{background:transparent; transform:none;}
+  @media (max-width:720px){
+    .site-nav .nav-tab{background:transparent; border:0;}
+    .site-nav .nav-tab.active{border:0;}
+  }
+  /* ---------- Video editor (light) ---------- */
+  :root{color-scheme:light;--bg:#F6F8F8;--panel:#FFFFFF;--panel2:#F1F5F5;--line:#DCE4E5;--ink:#0F1F22;--mute:#56676A;--cy:#12937E}
+  body{font-family:'Inter',system-ui,sans-serif; font-size:14px}
+  button{font-weight:500; border-radius:8px}
+  button:hover{border-color:#0E3B42}
+  button.pri,button.on{background:#0E3B42;border-color:#0E3B42;color:#fff;font-weight:600}
+  button.pri:hover{background:#0A4952;border-color:#0A4952}
+  button.hl{font-weight:600}
+  input,select,textarea{background:#fff;border-color:var(--line)}
+  header{background:#ECF4F1;border-bottom-color:#CDE3DD}
+  .pagetitle{color:#0F1F22;font-weight:700;letter-spacing:-0.01em}
+  .stage,.editor,.card{border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(15,31,34,0.05)}
+  .stage{background:#ECF4F1;border-color:#CDE3DD}
+  .card h2{font-weight:700;font-size:15px}
+  .adds button{background:#EAF4F1;border-color:#CDE3DD}
+  .adds button:hover{border-color:#12937E}
+  #layers li.sel{background:#EAF4F1;border-color:#12937E}
+  .chips button.on{outline-color:#0E3B42}
+  .drop{background:#ECF4F1e6;color:#0E3B42;border-color:#12937E}
+  .ruler .tk{background:#EEF3F3}
+  .tick{border-left-color:#CFD9DA}
+  .tr{border-bottom-color:var(--line)}
+  .tr .lb{background:#FAFCFC}
+  .seg{background:#CFE7E1;border-color:#9FD9CC;color:#0E3B42}
+  .seg.sel{outline-color:#0E3B42}
+  .lay.sel{outline-color:#0E3B42}
+  .trn{background:#fff;border-color:#9AA8AA}
+  .trn.on{background:#12937E;border-color:#12937E}.trn.on b{color:#fff}
+  .trn.sel{outline-color:#0E3B42}
+  .modal{background:rgba(15,31,34,0.45)}
+  .mbox{border-radius:14px}
+  .mbox h3{color:#0F1F22;font-weight:700}
+  .prog,.rbar{background:#E6ECEC}
+  #toast{background:#0E3B42;color:#fff;font-weight:600}
 </style>
 </head>
 <body>
