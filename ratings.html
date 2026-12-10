@@ -1091,6 +1091,92 @@
     .star-hit{top:-8px; bottom:-8px;}
   }
 </style>
+<style id="light-theme">
+  /* ============ LIGHT THEME (matches homepage) ============ */
+  :root{
+    --teal:#0E3B42; --teal-2:#0A4952; --teal-text:#0B7A6E; --ring:#12937E;
+    --mint:#00FFD1; --mint-soft:#E6FBF6;
+    --bg:#FFFFFF; --bg-alt:#F6F8F8; --tint:#EAF4F1; --tint-2:#ECF4F1; --tint-line:#CDE3DD;
+    --ink:#0F1F22; --ink-soft:#56676A; --line:#E3E8E9;
+    --shadow-sm:0 1px 2px rgba(15,31,34,0.06); --shadow-md:0 6px 20px rgba(15,31,34,0.07);
+    --line-light:#E3E8E9;
+  }
+  body{background:var(--bg); color:var(--ink);}
+  h1,h2,h3,h4,.display{font-family:'Inter',sans-serif; letter-spacing:-0.02em; font-weight:700;}
+
+  /* Nav: brand teal so the logo stays identical */
+  .site-nav{background:var(--teal); border-bottom:0;}
+  .nav-tabs{background:transparent; border:0;}
+  .nav-tab{color:rgba(255,255,255,0.75); border-radius:8px;}
+  .nav-tab.active{background:rgba(255,255,255,0.1); color:#fff; box-shadow:inset 0 -2px 0 var(--mint);}
+  .social-btn{border-color:rgba(255,255,255,0.25);}
+  .social-btn:hover{background:transparent; transform:none;}
+  .nav-cta{border-radius:8px;}
+  @media (max-width:720px){
+    .nav-tabs{justify-content:flex-start;}
+    .nav-tab{background:transparent; border:0;}
+    .nav-tab.active{border:0;}
+  }
+
+  /* Footer */
+  .site-footer{background:var(--teal); color:rgba(255,255,255,0.7); border-top:0;}
+  .footer-support-btn{font-family:'Inter',sans-serif; border-radius:8px; font-size:0.74rem;}
+  .footer-support-btn:hover{box-shadow:none; transform:none; background:#4DFFE0;}
+  /* ---------- Gear Index ---------- */
+  .gi-header{background:var(--tint-2); color:var(--ink); border-bottom:1px solid var(--tint-line); padding-top:48px; padding-bottom:64px;}
+  .gi-title{text-transform:none; color:var(--ink);}
+  .gi-title .mint{color:var(--teal-text);}
+  .gi-sub{color:var(--ink-soft);}
+
+  .controls-card{border-color:var(--line); border-radius:12px; box-shadow:var(--shadow-md);}
+  .share-btn{background:#fff; border-color:var(--line);}
+  .share-btn:hover{background:#fff; color:var(--ring); border-color:var(--ring);}
+  .category-toggle{background:var(--bg-alt); border-color:var(--line); border-radius:10px;}
+  .category-toggle button{border-radius:8px; font-weight:600;}
+  .category-toggle button.active{background:var(--teal); color:#fff;}
+  .field label{font-family:'Inter',sans-serif; letter-spacing:0; text-transform:none; font-size:0.82rem; font-weight:500; color:var(--ink);}
+  select, input[type="text"]{background:#fff; border:1px solid var(--line); border-radius:8px;}
+  select:focus, input[type="text"]:focus{border-color:var(--teal); box-shadow:0 0 0 3px rgba(14,59,66,0.08);}
+  .count-pill{font-family:'Inter',sans-serif;}
+
+  .table-shell{border-color:var(--line); border-radius:12px; box-shadow:var(--shadow-md);}
+  .grid-head{background:var(--tint-2); border-bottom-color:var(--tint-line); font-family:'Inter',sans-serif; font-weight:600; letter-spacing:0.04em; color:var(--teal);}
+  .row{border-bottom-color:var(--line);}
+  .row:nth-child(even){background:#FAFCFC;}
+  .row:hover{background:var(--tint);}
+  .cell-brand{font-family:'Inter',sans-serif; font-weight:500; letter-spacing:0.02em;}
+  .stat-num{font-family:'Inter',sans-serif; font-variant-numeric:tabular-nums;}
+  .bar-track{background:#E6ECEC;}
+  .bar-fill{background:var(--teal);}
+  .bar-fill.overall{background:var(--ring);}
+  .stars{color:#DDE3E4;}
+  .stars-na,.empty-state{font-family:'Inter',sans-serif;}
+  .rate-label{background:#fff; border-color:var(--tint-line); color:var(--teal-text);}
+  .rate-label:hover{background:var(--tint); color:var(--teal); border-color:var(--ring);}
+
+  .rate-modal,.equip-modal{border-radius:14px; box-shadow:var(--shadow-md);}
+  .rate-modal-overlay,.equip-modal-overlay{background:rgba(15,31,34,0.45);}
+  .rate-modal-eyebrow,.equip-modal-eyebrow{font-family:'Inter',sans-serif; color:var(--teal-text); font-weight:600; letter-spacing:0.08em;}
+  .rate-modal-title,.equip-modal-title{font-family:'Inter',sans-serif; font-weight:700; letter-spacing:-0.01em;}
+  .rate-slider-row .rate-slider-value{font-family:'Inter',sans-serif; color:var(--teal-text);}
+  .rate-slider-row input[type="range"]{background:linear-gradient(to right, var(--ring) 0%, var(--ring) var(--fill,50%), #E3E8E9 var(--fill,50%), #E3E8E9 100%);}
+  .rate-slider-row input[type="range"]::-webkit-slider-thumb{border-color:var(--ring);}
+  .rate-slider-row input[type="range"]::-moz-range-thumb{border-color:var(--ring);}
+  .rate-slider-row input[type="range"]::-moz-range-progress{background:var(--ring);}
+  .rate-slider-ticks{font-family:'Inter',sans-serif;}
+  .rate-modal-submit,.equip-modal-submit{background:var(--teal); color:#fff; border-radius:10px; font-weight:600;}
+  .rate-modal-submit:hover,.equip-modal-submit:hover{filter:none; background:var(--teal-2);}
+  .equip-field input[type="text"],.equip-field textarea,.equip-field select{border-color:var(--line); border-radius:8px;}
+  .equip-type-btn{border-color:var(--line); border-radius:8px; font-weight:600;}
+  .equip-type-btn.active{background:var(--teal); border-color:var(--teal); color:#fff;}
+  .equip-number-bar{border-color:var(--line); border-radius:8px;}
+  .equip-number-btn{font-family:'Inter',sans-serif; border-right-color:var(--line);}
+  .equip-number-btn.active{background:var(--teal); color:#fff;}
+
+  .submit-equip-fab{background:var(--tint); border-color:var(--tint-line); color:var(--teal); font-weight:500; border-radius:8px;}
+  .submit-equip-fab:hover{background:#DDEFEA; color:var(--teal);}
+  .live-dot{display:inline-block; width:0.62em; height:0.62em; border-radius:50%; background:#12937E; vertical-align:0.05em; margin:0 0.1em;}
+</style>
 </head>
 <body>
 
@@ -1119,7 +1205,7 @@
 <header class="gi-header">
   <div class="gi-header-inner">
     <h1 class="gi-title">Equipment <span class="mint">Ratings</span></h1>
-    <p class="gi-sub">Explore the world’s largest database of table tennis rubber and blade ratings, with 🟢 LIVE DATA updated daily by thousands of players. Search by name, filter by brand, and compare key performance characteristics, all-in-one place.</p>
+    <p class="gi-sub">Explore the world’s largest database of table tennis rubber and blade ratings, with <span class="live-dot" aria-hidden="true"></span> LIVE DATA updated daily by thousands of players. Search by name, filter by brand, and compare key performance characteristics, all-in-one place.</p>
   </div>
 </header>
 
