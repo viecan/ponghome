@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <title>Partner with Pong Home: Sponsorships, Advertising & Video | Pong Home</title>
-<meta name="description" content="Reach a highly engaged table tennis audience through Pong Home. Sponsored articles, featured placements, social posts, 30s video creation, marketplace listings, and Gear Index banner ads, with transparent pricing.">
+<meta name="description" content="Reach a highly engaged table tennis audience through Pong Home. Sponsored articles, featured placements, social posts, 30s video creation, and Gear Index banner ads, with transparent pricing.">
 <link rel="canonical" href="https://ponghome.com/partnership">
 <meta name="robots" content="index, follow">
 
@@ -25,7 +25,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pong Home">
 <meta property="og:title" content="Partner with Pong Home: Sponsorships, Advertising & Video">
-<meta property="og:description" content="Reach a highly engaged table tennis audience through Pong Home. Sponsored articles, featured placements, social posts, 30s video creation, marketplace listings, and Gear Index banner ads, with transparent pricing.">
+<meta property="og:description" content="Reach a highly engaged table tennis audience through Pong Home. Sponsored articles, featured placements, social posts, 30s video creation, and Gear Index banner ads, with transparent pricing.">
 <meta property="og:url" content="https://ponghome.com/partnership">
 <meta property="og:image" content="https://ponghome.com/og-image.jpg">
 <meta property="og:locale" content="en_US">
@@ -33,7 +33,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Partner with Pong Home: Sponsorships, Advertising & Video">
-<meta name="twitter:description" content="Reach a highly engaged table tennis audience through Pong Home. Sponsored articles, featured placements, social posts, 30s video creation, marketplace listings, and Gear Index banner ads.">
+<meta name="twitter:description" content="Reach a highly engaged table tennis audience through Pong Home. Sponsored articles, featured placements, social posts, 30s video creation, and Gear Index banner ads.">
 <meta name="twitter:image" content="https://ponghome.com/og-image.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,14 +45,20 @@
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Pong Home Partnership and Advertising",
-  "description": "Sponsorship and advertising options on Pong Home, including sponsored content, featured articles, social media posts, marketplace listings, and Gear Index banner ads.",
+  "description": "Sponsorship and advertising options on Pong Home, including sponsored content, featured articles, social media posts, and Gear Index banner ads.",
   "url": "https://ponghome.com/partnership",
   "provider": {
     "@type": "Organization",
     "name": "Pong Home",
     "url": "https://ponghome.com/"
   },
-  "areaServed": ["CA", "US", "DE", "FR", "ES"],
+  "areaServed": [
+    "CA",
+    "US",
+    "DE",
+    "FR",
+    "ES"
+  ],
   "offers": [
     {
       "@type": "Offer",
@@ -81,20 +87,6 @@
       "price": "185",
       "priceCurrency": "USD",
       "url": "https://buy.stripe.com/dRm7sL1FV7jrbCn5waabK0f"
-    },
-    {
-      "@type": "Offer",
-      "name": "Sponsored Listing",
-      "price": "350",
-      "priceCurrency": "USD",
-      "url": "https://buy.stripe.com/8x29AT84jeLT35R7EiabK05"
-    },
-    {
-      "@type": "Offer",
-      "name": "Boosted Listing",
-      "price": "35",
-      "priceCurrency": "USD",
-      "url": "https://buy.stripe.com/9B6bJ14S71Z70XJcYCabK06"
     },
     {
       "@type": "Offer",
@@ -134,14 +126,6 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A 30 second video creation with Pong Home costs $185. The team handles filming and editing to produce a polished, viral-style video ready for social media."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a Marketplace listing cost on Pong Home?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A Sponsored Listing on the Pong Home Marketplace is $350 per month. A Boosted Listing, which gives shorter-term visibility, is $35 per week."
       }
     },
     {
@@ -194,7 +178,7 @@
   .mono{font-family:'JetBrains Mono',monospace;}
   a{color:inherit;}
 
-  /* ============ NAV (matches ponghome.com) ============ */
+  /* ============ NAV ============ */
   .site-nav{
     position:sticky;
     top:0;
@@ -206,9 +190,9 @@
     max-width:1180px;
     margin:0 auto;
     padding:16px 28px;
-    display:flex;
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
     align-items:center;
-    justify-content:space-between;
     gap:20px;
   }
   .nav-logo{
@@ -222,7 +206,9 @@
     letter-spacing:0.01em;
     text-decoration:none;
   }
-  .nav-logo span.sub{color:#fff;}
+  .nav-logo span.sub{
+    color:#fff;
+  }
   .nav-tabs{
     display:flex;
     gap:6px;
@@ -247,10 +233,46 @@
     text-decoration:none;
     display:inline-block;
   }
-  .nav-tab.active{background:var(--mint); color:var(--bg-deeper);}
-  .nav-tab:not(.active):hover{color:#fff;}
-  .nav-right{display:flex; align-items:center; gap:12px;}
-  .social-row{display:flex; align-items:center; gap:10px;}
+  .nav-tab.active{
+    background:var(--mint);
+    color:var(--bg-deeper);
+  }
+  .nav-tab:not(.active):hover{
+    color:#fff;
+  }
+  .nav-cta{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:transparent;
+    color:var(--mint);
+    border:1.5px solid var(--mint);
+    padding:9px 16px;
+    border-radius:999px;
+    font-weight:600;
+    font-size:0.85rem;
+    text-decoration:none;
+    white-space:nowrap;
+    transition:background 0.25s ease, color 0.25s ease;
+  }
+  .nav-cta:hover{
+    background:var(--mint);
+    color:var(--bg-deeper);
+  }
+
+  .nav-right{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:12px;
+  }
+
+  /* social icon buttons — used to follow, not to book */
+  .social-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
   .social-btn{
     display:inline-flex;
     align-items:center;
@@ -265,14 +287,42 @@
     transition:border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
   }
   .social-btn svg{width:17px;height:17px;fill:currentColor;}
-  .social-btn:hover{border-color:var(--mint); background:var(--mint-soft); color:var(--mint); transform:translateY(-2px);}
+  .social-btn:hover{
+    border-color:var(--mint);
+    background:var(--mint-soft);
+    color:var(--mint);
+    transform:translateY(-2px);
+  }
+  .social-btn.on-light{
+    border-color:var(--line-light);
+    color:var(--ink-soft);
+  }
+  .social-btn.on-light:hover{
+    border-color:var(--mint-dim);
+    background:var(--mint-soft);
+    color:var(--mint-dim);
+  }
 
   @media (max-width:720px){
-    .nav-inner{flex-wrap:wrap; padding:12px 16px; gap:10px; justify-content:center;}
-    .nav-logo{order:1; font-size:1.1rem;}
-    .nav-right{order:2; gap:8px;}
+    .nav-inner{
+      display:flex;
+      flex-wrap:wrap;
+      padding:12px 16px;
+      gap:10px;
+      justify-content:center;
+    }
+    .nav-logo{
+      order:1;
+      font-size:1.1rem;
+    }
+    .nav-right{
+      order:2;
+      gap:8px;
+    }
     .social-btn{width:34px; height:34px;}
     .social-btn svg{width:15px; height:15px;}
+    .nav-right .social-row{display:none;}
+    .nav-cta{display:none;}
     .nav-tabs{
       order:3;
       flex-basis:100%;
@@ -296,7 +346,12 @@
       background:rgba(255,255,255,0.06);
       border:1px solid var(--line-dark);
     }
-    .nav-tab.active{border-color:var(--mint);}
+    .nav-tab.active{
+      border-color:var(--mint);
+    }
+  }
+  @media (max-width:380px){
+    .nav-tab{font-size:0.68rem; padding:6px 10px;}
   }
 
   /* ============ PARTNERSHIP HERO ============ */
@@ -454,17 +509,90 @@
     .footer-social-mobile{display:inline;}
   }
 </style>
+
+<style id="light-theme">
+  /* ============ LIGHT THEME (matches index) ============ */
+  :root{
+    --teal:#0E3B42; --teal-2:#0A4952; --teal-text:#0B7A6E;
+    --mint:#00FFD1; --mint-soft:#E6FBF6;
+    --bg:#FFFFFF; --bg-alt:#F6F8F8; --ink:#0F1F22; --ink-soft:#56676A; --line:#E3E8E9;
+    --tint:#EAF4F1; --tint-line:#CDE3DD;
+    --shadow-sm:0 1px 2px rgba(15,31,34,0.06);
+    --shadow-md:0 6px 20px rgba(15,31,34,0.07);
+  }
+  body{background:var(--bg); color:var(--ink);}
+  h1,h2,h3,h4,.display{font-family:'Inter',sans-serif; letter-spacing:-0.02em;}
+  h1,h2{font-weight:700;}
+  h3,h4{font-weight:600;}
+
+  /* Nav */
+  .site-nav{background:var(--teal); border-bottom:0;}
+  .nav-tabs{background:transparent; border:0;}
+  .nav-tab{color:rgba(255,255,255,0.75); border-radius:8px;}
+  .social-btn{border-color:rgba(255,255,255,0.25);}
+  .social-btn:hover{background:transparent; transform:none;}
+  @media (max-width:720px){ .nav-tab{background:transparent; border:0;} }
+
+  /* Hero */
+  .pt-header{background:#ECF4F1; color:var(--ink); border-bottom:1px solid #D6E8E4; padding-top:64px;}
+  .pt-eyebrow{font-family:'Inter',sans-serif; color:var(--teal-text); font-weight:600; letter-spacing:0.08em;}
+  .pt-title{font-size:clamp(2rem, 4.4vw, 3.2rem); line-height:1.1;}
+  .pt-title .mint{color:var(--teal-text);}
+  .pt-sub{color:var(--ink-soft);}
+
+  /* Cards */
+  .pt-item{border-color:#DCE3E4; border-radius:12px; box-shadow:var(--shadow-sm);}
+  .pt-item:hover{transform:none; border-color:#9FD9CC; box-shadow:var(--shadow-md);}
+  .pt-price{font-family:'Inter',sans-serif; font-weight:600; color:var(--teal); background:var(--tint); border:1px solid var(--tint-line);}
+
+  /* Buttons */
+  .pt-cta{font-family:'Inter',sans-serif; font-weight:600; font-size:0.85rem; background:var(--teal); color:#fff; border-radius:10px; padding:11px 20px;}
+  .pt-cta:hover{background:var(--teal-2); transform:none; box-shadow:none;}
+
+  /* Contact */
+  .pt-contact{background:var(--teal); border-radius:12px;}
+  .pt-contact p{color:rgba(255,255,255,0.85);}
+  .pt-contact-btn{font-family:'Inter',sans-serif; background:var(--mint); color:var(--teal); border-color:var(--mint); border-radius:10px; font-size:0.85rem; padding:10px 18px;}
+  .pt-contact-btn:hover{background:#4DFFE0; color:var(--teal);}
+
+  /* Footer */
+  .site-footer{background:var(--teal); color:rgba(255,255,255,0.7); border-top:0;}
+
+  /* ---------- Tools dropdown ---------- */
+  .nav-dd{position:relative; display:inline-flex;}
+  .nav-dd-btn{display:inline-flex !important; align-items:center; gap:6px;}
+  .nav-dd-chev{transition:transform .2s ease;}
+  .nav-dd.open .nav-dd-btn{background:rgba(255,255,255,0.1); color:#fff;}
+  .nav-dd.open .nav-dd-chev{transform:rotate(180deg);}
+  .nav-dd-menu{position:absolute; top:calc(100% + 10px); left:50%; transform:translateX(-50%); min-width:290px; background:#fff; border:1px solid #E3E8E9; border-radius:12px; box-shadow:0 12px 32px rgba(15,31,34,0.16); padding:6px; z-index:60; text-align:left;}
+  .nav-dd-menu[hidden]{display:none;}
+  .nav-dd-item{display:flex; flex-direction:column; gap:2px; padding:10px 12px; border-radius:8px; text-decoration:none; color:#0F1F22;}
+  .nav-dd-item:hover,.nav-dd-item:focus{background:#EAF4F1; outline:none;}
+  .nav-dd-title{font-weight:600; font-size:0.92rem;}
+  .nav-dd-desc{font-size:0.78rem; color:#56676A;}
+  @media (max-width:720px){
+    .nav-tabs{overflow:visible !important; justify-content:center !important;}
+    .nav-dd-menu{left:auto; right:0; transform:none; min-width:230px; top:calc(100% + 8px);}
+  }
+</style>
 </head>
 <body>
 
 <nav class="site-nav">
   <div class="nav-inner">
     <a class="nav-logo" href="/">PONG<span class="sub">·HOME</span></a>
-    <div class="nav-tabs" role="tablist">
+    <div class="nav-tabs">
       <a class="nav-tab" href="/">Home</a>
+      <a class="nav-tab" href="/table-tennis-guides">Insights</a>
       <a class="nav-tab" href="/ratings">Gear Index</a>
-      <a class="nav-tab" href="/marketplace">Marketplace</a>
-      <a class="nav-tab" href="/discount">Discount Center</a>
+      <div class="nav-dd" id="toolsDD">
+        <button type="button" class="nav-tab nav-dd-btn" id="toolsBtn" aria-haspopup="true" aria-expanded="false" aria-controls="toolsMenu">Tools <svg class="nav-dd-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+        <div class="nav-dd-menu" id="toolsMenu" role="menu" hidden>
+          <a class="nav-dd-item" role="menuitem" href="/aicoach"><span class="nav-dd-title">AI Coach</span><span class="nav-dd-desc">Analyze your technique from video</span></a>
+          <a class="nav-dd-item" role="menuitem" href="/editor"><span class="nav-dd-title">Video Editor</span><span class="nav-dd-desc">Slow motion, comments and rallies only</span></a>
+          <a class="nav-dd-item" role="menuitem" href="/scoreboard"><span class="nav-dd-title">Scoreboard</span><span class="nav-dd-desc">Free singles and doubles scoreboard</span></a>
+        </div>
+      </div>
     </div>
     <div class="nav-right">
       <div class="social-row">
@@ -483,7 +611,7 @@
   <div class="pt-header-inner">
     <span class="pt-eyebrow">Partner with Pong Home</span>
     <h1 class="pt-title">Connect with more <span class="mint">table tennis fans</span></h1>
-    <p class="pt-sub">Reach thousands of highly-engaged table tennis fans across North America and Europe. Choose from sponsored content, featured placements, social posts, marketplace listings, and Gear Index banner ads, all with transparent, upfront pricing.</p>
+    <p class="pt-sub">Reach thousands of highly-engaged table tennis fans across North America and Europe. Choose from sponsored content, featured placements, social posts, and Gear Index banner ads, all with transparent, upfront pricing.</p>
   </div>
 </header>
 
@@ -535,29 +663,6 @@
     </div>
   </section>
 
-  <section class="pt-section" aria-labelledby="marketplace-heading">
-    <h2 class="pt-section-title" id="marketplace-heading">Marketplace &amp; Advertising</h2>
-    <p class="pt-section-note">Put your listing in front of buyers actively shopping for table tennis gear on the Pong Home Marketplace.</p>
-
-    <div class="pt-item">
-      <div class="pt-item-body">
-        <h3>Sponsored Listing</h3>
-        <p>Priority placement for your Marketplace listing, keeping it visible to buyers for a full month.</p>
-        <span class="pt-price">$350 / month</span>
-      </div>
-      <a class="pt-cta" href="https://buy.stripe.com/8x29AT84jeLT35R7EiabK05" target="_blank" rel="noopener">Book Now</a>
-    </div>
-
-    <div class="pt-item">
-      <div class="pt-item-body">
-        <h3>Boosted Listing</h3>
-        <p>A short-term visibility boost for your Marketplace listing, ideal for time-sensitive sales or promotions.</p>
-        <span class="pt-price">$35 / week</span>
-      </div>
-      <a class="pt-cta" href="https://buy.stripe.com/9B6bJ14S71Z70XJcYCabK06" target="_blank" rel="noopener">Book Now</a>
-    </div>
-  </section>
-
   <section class="pt-section" aria-labelledby="gear-index-heading">
     <h2 class="pt-section-title" id="gear-index-heading">Gear Index Banner Ad</h2>
     <p class="pt-section-note">Advertise directly on the world's largest table tennis rubber and blade rating database.</p>
@@ -592,6 +697,19 @@
     <span class="footer-social-mobile"><span class="footer-follow">Follow us on</span> <a href="https://www.instagram.com/pong_home/" target="_blank" rel="noopener" style="color:var(--mint-dim);">Instagram</a> &middot; <a href="https://www.facebook.com/pingpong.coaching/" target="_blank" rel="noopener" style="color:var(--mint-dim);">Facebook</a></span>
   </span>
 </footer>
+
+<script>
+  // Tools dropdown: click/tap to open, works on desktop and mobile
+  (function(){
+    var dd=document.getElementById('toolsDD'), btn=document.getElementById('toolsBtn'), menu=document.getElementById('toolsMenu');
+    if(!dd||!btn||!menu) return;
+    function setOpen(o){ dd.classList.toggle('open',o); menu.hidden=!o; btn.setAttribute('aria-expanded',o?'true':'false'); }
+    btn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); setOpen(menu.hidden); });
+    document.addEventListener('click',function(e){ if(!dd.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ setOpen(false); btn.focus(); } });
+    window.addEventListener('resize',function(){ setOpen(false); });
+  })();
+</script>
 
 </body>
 </html>
