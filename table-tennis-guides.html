@@ -1884,6 +1884,23 @@
     var zhangCard = grid.querySelector('a.blog-card[href="/table-tennis-guides/zhang-jike-pongbot-global-brand-ambassador"]');
     var victasCard = grid.querySelector('a.blog-card[href="/table-tennis-guides/victas-sponsorship"]');
     if(zhangCard) grid.insertBefore(zhangCard, grid.firstElementChild);
+
+    var racquetsUpCard = null;
+    grid.querySelectorAll('a.blog-card').forEach(function(card){
+      var title = card.querySelector('h2');
+      if(card.getAttribute('href') === '/table-tennis-guides/racquetsup-expo-toronto-2027' &&
+         title && title.textContent.trim() === 'RacquetsUp Expo 2027'){
+        racquetsUpCard = card;
+      }
+    });
+    if(racquetsUpCard){
+      var articleCardsBeforeSecondPage = Array.prototype.slice.call(grid.querySelectorAll('a.blog-card'))
+        .filter(function(card){ return card !== racquetsUpCard; });
+      var secondPageFirstCard = articleCardsBeforeSecondPage[21];
+      if(secondPageFirstCard) grid.insertBefore(racquetsUpCard, secondPageFirstCard);
+      else grid.appendChild(racquetsUpCard);
+    }
+
     if(victasCard){
       var articleCards = Array.prototype.slice.call(grid.querySelectorAll('a.blog-card'))
         .filter(function(card){ return card !== victasCard; });
