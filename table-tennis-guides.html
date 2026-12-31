@@ -877,16 +877,11 @@
 
 <section class="blog-grid-wrap">
   <div class="blog-grid">
-    <a class="blog-card featured" href="/table-tennis-guides/victas-sponsorship" target="_blank" rel="noopener" data-views-base="22047" data-views-rate="3" data-views-interval-min="6" data-views-launch="2026-10-15T23:00:00">
+    <a class="blog-card" href="/table-tennis-guides/victas-sponsorship" target="_blank" rel="noopener" data-views-base="22047" data-views-rate="3" data-views-interval-min="6" data-views-launch="2026-10-15T23:00:00">
       <span class="card-views"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z"/><circle cx="12" cy="12" r="3"/></svg><span class="views-num">22,047</span> views</span>
-      <span class="feat-content">
-        <span class="feat-tags">
-          <span class="featured-badge">Featured</span>
-          <span class="card-tag">Equipment</span>
-        </span>
-        <h2>Victas Becomes Equipment Sponsor of the Pong Home Coaching Team</h2>
-        <p>Pong Home is teaming up with Victas to equip our coaches with the V&gt;22 Double Extra, V&gt;15 Sticky, Curl P1V, Spinpips D1, and more.</p>
-      </span>
+      <span class="card-tag">Equipment</span>
+      <h2>Victas Becomes Equipment Sponsor of the Pong Home Coaching Team</h2>
+      <p>Pong Home is teaming up with Victas to equip our coaches with the V&gt;22 Double Extra, V&gt;15 Sticky, Curl P1V, Spinpips D1, and more.</p>
       <div class="card-footer">
         <span class="card-read">Read more <span class="arrow">→</span></span>
         <span class="card-actions">
@@ -994,11 +989,16 @@
     </a>
 
 
-    <a class="blog-card" href="/table-tennis-guides/zhang-jike-pongbot-global-brand-ambassador" target="_blank" rel="noopener" data-views-base="2140" data-views-rate="24" data-views-interval-min="6" data-views-launch="2026-09-08T10:00:00">
+    <a class="blog-card featured" href="/table-tennis-guides/zhang-jike-pongbot-global-brand-ambassador" target="_blank" rel="noopener" data-views-base="2140" data-views-rate="24" data-views-interval-min="6" data-views-launch="2026-09-08T10:00:00">
       <span class="card-views"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z"/><circle cx="12" cy="12" r="3"/></svg><span class="views-num">2,140</span> views</span>
-      <span class="card-tag">Equipment</span>
-      <h2>Zhang Jike Joins PongBot as Global Brand Ambassador, in Partnership with Pong Home</h2>
-      <p>Grand Slam champion Zhang Jike is now the face of PongBot's training robot lineup, headlined by a black gold OMNI PRO edition carrying his name. Pong Home readers save 15% with code PH05.</p>
+      <span class="feat-content">
+        <span class="feat-tags">
+          <span class="featured-badge">Featured</span>
+          <span class="card-tag">Equipment</span>
+        </span>
+        <h2>Zhang Jike Joins PongBot as Global Brand Ambassador, in Partnership with Pong Home</h2>
+        <p>Grand Slam champion Zhang Jike is now the face of PongBot's training robot lineup, headlined by a black gold OMNI PRO edition carrying his name. Pong Home readers save 15% with code PH05.</p>
+      </span>
       <div class="card-footer">
         <span class="card-read">Read more <span class="arrow">&rarr;</span></span>
         <span class="card-actions">
@@ -1880,6 +1880,17 @@
     var paginationEl = document.getElementById('blogPagination');
     var filterBar = document.getElementById('filterBar');
     if(!grid || !paginationEl) return;
+
+    var zhangCard = grid.querySelector('a.blog-card[href="/table-tennis-guides/zhang-jike-pongbot-global-brand-ambassador"]');
+    var victasCard = grid.querySelector('a.blog-card[href="/table-tennis-guides/victas-sponsorship"]');
+    if(zhangCard) grid.insertBefore(zhangCard, grid.firstElementChild);
+    if(victasCard){
+      var articleCards = Array.prototype.slice.call(grid.querySelectorAll('a.blog-card'))
+        .filter(function(card){ return card !== victasCard; });
+      var seventhArticleCard = articleCards[6];
+      if(seventhArticleCard) grid.insertBefore(victasCard, seventhArticleCard);
+      else grid.appendChild(victasCard);
+    }
 
     var allCards = Array.prototype.slice.call(grid.querySelectorAll('a.blog-card'));
     var filteredCards = allCards;
