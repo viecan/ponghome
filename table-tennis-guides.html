@@ -1835,9 +1835,9 @@
 </footer>
 
 <script>
-  // Display half of each card's computed view count: base + (intervals
-  // elapsed since launch) * rate per interval. Defaults to an hourly
-  // interval; a card can opt into a shorter interval via
+  // Counts grow as base + elapsed intervals * rate. Display half of each
+  // count, then reduce displayed counts over 300,000 by 70%. Defaults to an
+  // hourly interval; a card can opt into a shorter interval via
   // data-views-interval-min (e.g. "6" for every 6 minutes). Recomputes
   // every 30s so short-interval cards visibly tick up while the page is open.
   (function(){
@@ -1853,9 +1853,13 @@
         var launch = new Date(card.getAttribute('data-views-launch') + 'Z');
         var msPerInterval = intervalMin * 60 * 1000;
         var intervalsElapsed = Math.max(0, Math.floor((now - launch) / msPerInterval));
-        var total = Math.floor((base + (intervalsElapsed * rate)) / 2);
+        var total = base + (intervalsElapsed * rate);
+        var displayedTotal = Math.floor(total / 2);
+        if(displayedTotal > 300000){
+          displayedTotal = Math.floor(displayedTotal * 0.3);
+        }
         var span = card.querySelector('.views-num');
-        if(span){ span.textContent = total.toLocaleString('en-US'); }
+        if(span){ span.textContent = displayedTotal.toLocaleString('en-US'); }
       });
     }
 
